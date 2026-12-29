@@ -38,3 +38,35 @@ This project analyses Superstore sales data using SQL and MySQL Workbench to und
 
 ## Objective
 To analyse sales data using SQL and generate useful business insights for better decision-making.
+## Power BI Dashboard
+
+Created an interactive Superstore Sales Analysis Dashboard using Microsoft Power BI to visualize business performance and identify sales trends.
+
+### Key Performance Indicators (KPIs)
+- Total Sales: 2.33M
+- Total Profit: 292.30K
+- Total Quantity: 39K
+- Profit Margin: 12.56%
+- Average Order Value: 455.20
+
+### Dashboard Visualizations
+- Sales by Category
+- Sales by Region
+- Sales by Order Date
+- Sales by Sub-Category
+- Sales by Customer Segment
+- Profit by Category
+- Top Products by Sales
+- Interactive Region Slicer
+
+### Power BI Skills Used
+- Data Visualization
+- DAX Measures
+- KPI Cards
+- Interactive Slicers
+- Sales and Profitability Analysis
+
+### Dashboard File
+`Superstore_Sales_Dashboard.pbix`
+
+The dashboard provides an overview of sales performance, profitability, product categories, and regional trends to support data-driven business decisions.
